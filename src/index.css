@@ -1,9 +1,25 @@
 @import "tailwindcss";
 
+@theme {
+  --animate-shimmer: shimmer 2.5s infinite linear;
+
+  @keyframes shimmer {
+    0% {
+      transform: translateX(-100%);
+    }
+
+    100% {
+      transform: translateX(100%);
+    }
+  }
+}
+
 body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  background-color: #0f172a; /* Slate 900 for premium dark mode feel */
-  color: #f8fafc; /* Slate 50 */
+  background-color: #0f172a;
+  /* Slate 900 for premium dark mode feel */
+  color: #f8fafc;
+  /* Slate 50 */
 }
